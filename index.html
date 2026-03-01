@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة وصفات القهوة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>☕ حاسبة وصفات القهوة</h1>
+      <p>احسب المقادير المثالية لقهوتك المفضلة</p>
+    </header>
+
+    <!-- Settings Section -->
+    <section class="settings-section">
+      <h2>⚙️ إعدادات التحضير</h2>
+      
+      <!-- Cups Input -->
+      <div class="setting-group">
+        <label for="cups">🫙 عدد الأكواب</label>
+        <div class="input-group">
+          <button id="btn-minus" class="btn-adjust">−</button>
+          <input type="number" id="cups" min="1" max="10" value="1">
+          <button id="btn-plus" class="btn-adjust">+</button>
+        </div>
+      </div>
+
+      <!-- Method Select -->
+      <div class="setting-group">
+        <label for="method">🔧 طريقة التحضير</label>
+        <select id="method">
+          <option value="v60">V60 — V60 Pour Over</option>
+          <option value="chemex">Chemex — Chemex</option>
+          <option value="french">French Press — French Press</option>
+          <option value="espresso">Espresso — Espresso</option>
+          <option value="aeropress">AeroPress — AeroPress</option>
+          <option value="cold">Cold Brew — Cold Brew</option>
+        </select>
+      </div>
+
+      <!-- Temperature Type -->
+      <div class="setting-group">
+        <label>🌡️ نوع التقديم</label>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="temp" value="hot" checked>
+            ☕ حار
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="temp" value="cold">
+            ❄️ بارد
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+      <h2>📊 النتائج</h2>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-icon">☕</div>
+          <div class="result-label">كمية البن</div>
+          <div class="result-value" id="coffee-amount">16</div>
+          <div class="result-unit">جرام</div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">💧</div>
+          <div class="result-label">كمية الماء</div>
+          <div class="result-value" id="water-amount">240</div>
+          <div class="result-unit">جرام</div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">⚖️</div>
+          <div class="result-label">نسبة الاستخلاص</div>
+          <div class="result-value" id="ratio">1:15</div>
+          <div class="result-unit">نسبة</div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">🫗</div>
+          <div class="result-label">الحجم الكلي</div>
+          <div class="result-value" id="total-volume">240</div>
+          <div class="result-unit">مل</div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">⏱️</div>
+          <div class="result-label">وقت التحضير</div>
+          <div class="result-value" id="brew-time">3-4</div>
+          <div class="result-unit">دقائق</div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">⚙️</div>
+          <div class="result-label">درجة الطحن</div>
+          <div class="result-value" id="grind-size">ناعم-متوسط</div>
+          <div class="result-unit"></div>
+        </div>
+
+        <div class="result-card">
+          <div class="result-icon">🌡️</div>
+          <div class="result-label">درجة الماء</div>
+          <div class="result-value" id="water-temp">93°</div>
+          <div class="result-unit">مئوية</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="steps-section">
+      <h2>📋 خطوات التحضير</h2>
+      <div id="steps-container" class="steps-container">
+        <!-- Steps will be inserted here by JavaScript -->
+      </div>
+    </section>
+
+    <!-- CTA Section - Order Now -->
+    <section class="cta-section">
+      <div class="cta-content">
+        <h3>☕ هل تريد تحسين قهوتك أكثر؟</h3>
+        <p>اطلب أفضل أنواع البن والمحاصيل من تاجركم الموثوق</p>
+        <a href="https://salla.sa/tagrkom" class="cta-button" target="_blank">🛍️ اطلب الآن</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 حاسبة وصفات القهوة | تم تطويره بـ ❤️</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
